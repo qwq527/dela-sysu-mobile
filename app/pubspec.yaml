@@ -1,4 +1,4 @@
-﻿name: dela_mobile
+name: dela_mobile
 description: "Dela 的手机客户端：连上电脑上的 Dela，也能在手机本机跑。"
 publish_to: 'none'
 version: 1.0.0+1
