@@ -1,0 +1,16 @@
+{
+  "name": "dela-mobile-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dela Mobile gateway: a headless Dela host that serves the Agent protocol over HTTP + SSE",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsx build.ts",
+    "start": "npm run build && node dist/main.cjs",
+    "dev": "tsx src/main.ts"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "tsx": "^4.20.6"
+  }
+}
