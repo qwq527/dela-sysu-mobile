@@ -1,7 +1,7 @@
 ﻿name: dela_mobile
 description: "Dela 的手机客户端：连上电脑上的 Dela，也能在手机本机跑。"
 publish_to: 'none'
-version: 0.48.0+49
+version: 1.0.0+1
 
 environment:
   sdk: ^3.14.0
@@ -24,6 +24,7 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
 
 
 
