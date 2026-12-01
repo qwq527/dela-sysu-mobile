@@ -1,4 +1,4 @@
-﻿# Dela 中大版 · 手机端
+# Dela 中大版 · 手机端
 
 Flutter 客户端 + Node 网关，把 Dela 的 Agent 协议暴露成 HTTP + SSE，手机可以连电脑上的 Dela，也可以在手机本机运行。
 
@@ -36,3 +36,8 @@ flutter build apk --release
 ## 许可
 
 GPL-3.0-or-later，见 `LICENSE`。本项目为 Dela 的独立适配，与中山大学无隶属关系。
+
+## 官网
+
+https://delasysu.netlify.app
+
