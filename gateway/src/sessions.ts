@@ -1,6 +1,6 @@
 ﻿// 会话管理：重命名、置顶、归档。Dela 的标题与可见性都只存在 sessions 表里。
-import { hostPorts } from '../../../dela-sysu/src/core/ports';
-import { live } from '../../../dela-sysu/src/core/agent/session/live';
+import { hostPorts } from '../../vendor/dela-sysu/src/core/ports';
+import { live } from '../../vendor/dela-sysu/src/core/agent/session/live';
 
 export interface SessionMeta {
   id: string;
@@ -98,3 +98,4 @@ export function listChildSessions(parentId: string): SessionMeta[] {
     archived: row.archived === 1,
   }));
 }
+

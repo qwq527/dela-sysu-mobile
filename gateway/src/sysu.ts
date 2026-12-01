@@ -1,8 +1,8 @@
-// SYSU 特有数据：课表、课程、待办。只读 SQL，避开模块入口里的 Electron 依赖。
+﻿// SYSU 特有数据：课表、课程、待办。只读 SQL，避开模块入口里的 Electron 依赖。
 import { z } from 'zod';
-import { getDatabase } from '../../../dela-sysu/src/app/main/database';
-import { registerCommandDomain } from '../../../dela-sysu/src/core/capabilities/commands';
-import { page, tool } from '../../../dela-sysu/src/core/capabilities/domain-tools';
+import { getDatabase } from '../../vendor/dela-sysu/src/app/main/database';
+import { registerCommandDomain } from '../../vendor/dela-sysu/src/core/capabilities/commands';
+import { page, tool } from '../../vendor/dela-sysu/src/core/capabilities/domain-tools';
 
 export interface TimetableLesson {
   id: number;
@@ -205,3 +205,4 @@ export function registerSysuCommands(): void {
     },
   });
 }
+

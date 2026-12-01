@@ -8,20 +8,9 @@ Flutter 客户端 + Node 网关，把 Dela 的 Agent 协议暴露成 HTTP + SSE�
 | --- | --- |
 | `app/` | Flutter 客户端 |
 | `gateway/` | Node 网关（TypeScript） |
+| `vendor/dela-sysu/` | 复用自 Dela 中大版的 core 源码（GPL-3.0） |
 
-## 依赖
-
-网关复用 `dela-sysu` 的 core，默认从同级目录读取：
-
-```text
-<workspace>/
-├─ dela-sysu/          # 上游 Dela 中大版源码（GPL-3.0）
-└─ dela-sysu-mobile/
-   ├─ app/
-   └─ gateway/
-```
-
-如果 `dela-sysu` 不在此位置，`gateway` 无法编译。
+`vendor/dela-sysu/src` 是上游源码的镜像，只读使用；修改请回到上游。
 
 ## 构建网关
 

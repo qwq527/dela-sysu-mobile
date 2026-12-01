@@ -4,21 +4,21 @@ import { readdirSync, statSync } from 'node:fs';
 import { relative } from 'node:path';
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
 import { timingSafeEqual } from 'node:crypto';
-import { AGENT_PROTOCOL_VERSION } from '../../../dela-sysu/src/core/protocol/agent';
-import { hostPorts } from '../../../dela-sysu/src/core/ports';
-import { errorMessage } from '../../../dela-sysu/src/core/protocol/contract';
-import { agentProtocol } from '../../../dela-sysu/src/core/agent/protocol';
-import { preloadPi } from '../../../dela-sysu/src/core/agent/session/store';
+import { AGENT_PROTOCOL_VERSION } from '../../vendor/dela-sysu/src/core/protocol/agent';
+import { hostPorts } from '../../vendor/dela-sysu/src/core/ports';
+import { errorMessage } from '../../vendor/dela-sysu/src/core/protocol/contract';
+import { agentProtocol } from '../../vendor/dela-sysu/src/core/agent/protocol';
+import { preloadPi } from '../../vendor/dela-sysu/src/core/agent/session/store';
 import type { EventHub } from './hub';
 import { listCourses, listLessons, listTodos, setTodoDone, todayRange } from './sysu';
-import { listSkills, setSkillEnabled } from '../../../dela-sysu/src/core/capabilities/skills';
+import { listSkills, setSkillEnabled } from '../../vendor/dela-sysu/src/core/capabilities/skills';
 import {
   addMcpServer,
   listMcpServers,
   refreshMcpServer,
   removeMcpServer,
   updateMcpServer,
-} from '../../../dela-sysu/src/core/capabilities/mcp';
+} from '../../vendor/dela-sysu/src/core/capabilities/mcp';
 import { listCommunityPosts, readCommunityPost } from './community';
 import {
   listArchivedSessions,
@@ -28,7 +28,7 @@ import {
 } from './sessions';
 import { permissionLabels, permissionModes, type ApprovalHub, type PermissionMode } from './permissions';
 import type { QuestionHub } from './questions';
-import { stageChatMedia } from '../../../dela-sysu/src/core/agent/media';
+import { stageChatMedia } from '../../vendor/dela-sysu/src/core/agent/media';
 
 export interface GatewayOptions {
   host: string;
@@ -577,6 +577,7 @@ function setCors(response: ServerResponse) {
   response.setHeader('Access-Control-Allow-Headers', 'Authorization, Content-Type');
   response.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
 }
+
 
 
 

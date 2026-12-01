@@ -1,4 +1,4 @@
-// 无界面宿主端口：纯 Node 实现，手机与开发机都用这一份。
+﻿// 无界面宿主端口：纯 Node 实现，手机与开发机都用这一份。
 import {
   copyFileSync,
   existsSync,
@@ -17,8 +17,8 @@ import type {
   Desktop,
   HostPorts,
   SecretNamespace,
-} from '../../../dela-sysu/src/core/ports';
-import { getDatabase } from '../../../dela-sysu/src/app/main/database';
+} from '../../vendor/dela-sysu/src/core/ports';
+import { getDatabase } from '../../vendor/dela-sysu/src/app/main/database';
 import type { EventHub } from './hub';
 
 export interface ProfilePaths {
@@ -180,3 +180,4 @@ export function createHostPorts(hub: EventHub, profile: ProfilePaths): HostPorts
     },
   };
 }
+

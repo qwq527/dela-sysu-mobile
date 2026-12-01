@@ -1,9 +1,9 @@
 ﻿// 权限模式与工具审批：只读 / 工作区内修改 / 完全权限。
 // 完全权限不打扰用户；只读直接拒绝改动；工作区模式下，越界写入与命令执行才需要确认。
 import { randomUUID } from 'node:crypto';
-import { live } from '../../../dela-sysu/src/core/agent/session/live';
-import { ensureLive } from '../../../dela-sysu/src/core/agent/session/run';
-import { hostPorts } from '../../../dela-sysu/src/core/ports';
+import { live } from '../../vendor/dela-sysu/src/core/agent/session/live';
+import { ensureLive } from '../../vendor/dela-sysu/src/core/agent/session/run';
+import { hostPorts } from '../../vendor/dela-sysu/src/core/ports';
 import type { EventHub } from './hub';
 import { isReadOnlyCommand, pathInside } from './rules';
 
@@ -257,5 +257,6 @@ export class ApprovalHub {
   }
 
 }
+
 
 

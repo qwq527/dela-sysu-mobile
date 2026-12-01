@@ -3,15 +3,15 @@ import { randomBytes } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { networkInterfaces } from 'node:os';
-import { provideHostPorts } from '../../../dela-sysu/src/core/ports';
-import { openDatabase } from '../../../dela-sysu/src/app/main/database';
-import { preloadPi } from '../../../dela-sysu/src/core/agent/session/store';
-import { shutdownSessions } from '../../../dela-sysu/src/core/agent/session/run';
-import { workspaceSchema } from '../../../dela-sysu/src/modules/workspace/data/schema';
-import { courseSchema } from '../../../dela-sysu/src/sysu/courses/data/schema';
-import { scheduleSchema } from '../../../dela-sysu/src/sysu/timetable/data/schema';
-import { todoSchema } from '../../../dela-sysu/src/modules/todo/data/schema';
-import { sysuTimetableModule } from '../../../dela-sysu/src/sysu/timetable';
+import { provideHostPorts } from '../../vendor/dela-sysu/src/core/ports';
+import { openDatabase } from '../../vendor/dela-sysu/src/app/main/database';
+import { preloadPi } from '../../vendor/dela-sysu/src/core/agent/session/store';
+import { shutdownSessions } from '../../vendor/dela-sysu/src/core/agent/session/run';
+import { workspaceSchema } from '../../vendor/dela-sysu/src/modules/workspace/data/schema';
+import { courseSchema } from '../../vendor/dela-sysu/src/sysu/courses/data/schema';
+import { scheduleSchema } from '../../vendor/dela-sysu/src/sysu/timetable/data/schema';
+import { todoSchema } from '../../vendor/dela-sysu/src/modules/todo/data/schema';
+import { sysuTimetableModule } from '../../vendor/dela-sysu/src/sysu/timetable';
 import { registerSysuCommands } from './sysu';
 import { EventHub } from './hub';
 import { ApprovalHub } from './permissions';
@@ -153,6 +153,7 @@ void main().catch((error: unknown) => {
   console.error('网关启动失败', error);
   process.exit(1);
 });
+
 
 
 

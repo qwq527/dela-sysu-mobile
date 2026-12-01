@@ -1,7 +1,7 @@
-// Agent 命令域：把「向用户提问」变成 dela 命令，任何权限模式下都能用。
+﻿// Agent 命令域：把「向用户提问」变成 dela 命令，任何权限模式下都能用。
 import { z } from 'zod';
-import { registerCommandDomain } from '../../../dela-sysu/src/core/capabilities/commands';
-import { tool } from '../../../dela-sysu/src/core/capabilities/domain-tools';
+import { registerCommandDomain } from '../../vendor/dela-sysu/src/core/capabilities/commands';
+import { tool } from '../../vendor/dela-sysu/src/core/capabilities/domain-tools';
 import { bridgeSession } from './permissions';
 import type { QuestionHub } from './questions';
 
@@ -42,3 +42,4 @@ export function registerQuestionCommand(questions: QuestionHub): void {
     },
   });
 }
+
